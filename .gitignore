@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.env.local
+.env.prod
+dist/
+.next/
+build/
+venv/
+out/
+.vercel
